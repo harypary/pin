@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "Wall hitting",
+    "slug": "pin",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon_wallhitting_1024.png",
+    "scheme": "pin",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.haryp.wallhitting",
+      "buildNumber": "2",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDevelopmentRegion": "ja_JP"
+      }
+    },
+    "android": {
+      "package": "com.haryp.wallhitting",
+      "adaptiveIcon": {
+        "backgroundColor": "#1E1E2E",
+        "foregroundImage": "./assets/images/icon_wallhitting_1024.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-8388601065600220~6608467187",
+          "iosAppId": "ca-app-pub-8388601065600220~6608467187"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5f84e68c-178f-464e-acdb-8cfe9bd182f4"
+      }
+    }
+  }
+}
